@@ -1,3 +1,5 @@
+
+
 # discordTTSBot
 
 ### Other language
@@ -24,7 +26,7 @@
 - `/join`
 - `/talk "message"`
 - `/leave `
-- `/language "lang-code"`
+- `/language "lang-code"` (Supported: en, fr, zh, pt, es)
 
 ### Bot link
 - [Bot](https://discord.com/api/oauth2/authorize?client_id=949268140267806743&permissions=2150639616&scope=bot%20applications.commands)
